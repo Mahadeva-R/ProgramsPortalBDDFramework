@@ -1,0 +1,941 @@
+INFO  2021-Dec-30 12:23:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:23:50  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:23:59  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:24:08  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:24:23  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:24:52  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:25:14  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 12:25:14  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 12:25:14  verifyParticipantDataInAPIAndDataBase :124 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 12:25:14  verifyParticipantDataInAPIAndDataBase :125 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 12:25:14  verifyParticipantDataInAPIAndDataBase :126 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 12:25:14  verifyParticipantDataInAPIAndDataBase :127 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 12:25:14  verifyParticipantDataInAPIAndDataBase :129 - Validating Participant data : 
+INFO  2021-Dec-30 12:25:14  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:25:30  modifyParticipantData :142 - Modifying participant information : 
+INFO  2021-Dec-30 12:25:36  verifyParticipantDataInAPIAndDataBase :124 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 12:25:36  verifyParticipantDataInAPIAndDataBase :125 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:25:36  verifyParticipantDataInAPIAndDataBase :126 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:25:36  verifyParticipantDataInAPIAndDataBase :127 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:25:36  verifyParticipantDataInAPIAndDataBase :129 - Validating Participant data : 
+INFO  2021-Dec-30 12:25:37  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:25:53  traverseToDeleteParticipantPage :151 - Deleting participant information : 
+INFO  2021-Dec-30 12:31:37  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:32:02  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:32:21  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 12:32:21  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 12:32:21  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 12:32:21  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 12:32:21  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 12:32:21  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 12:32:21  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 12:32:22  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:32:35  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 12:32:41  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 12:32:41  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:32:41  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:32:41  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:32:41  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 12:32:42  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:39:54  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:40:15  verifySuccessPopUpMessage :109 - Success Message : Participant is already present
+Close
+INFO  2021-Dec-30 12:40:15  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:40:45  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 12:40:45  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 12:40:46  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 12:40:46  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:40:46  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:40:46  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:40:46  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 12:40:46  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:41:04  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 12:41:11  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 12:41:11  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:41:11  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:41:11  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 12:41:11  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 12:41:11  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:41:31  traverseToDeleteParticipantPage :152 - Deleting participant information : 
+INFO  2021-Dec-30 12:41:37  verifySuccessPopUpMessage :109 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 12:50:24  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 12:50:29  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:45:35  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:46:04  verifySuccessPopUpMessage :109 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 13:46:05  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:46:26  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 13:46:26  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 13:46:26  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 13:46:26  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 13:46:26  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 13:46:26  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 13:46:26  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 13:46:27  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:46:45  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 13:46:50  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 13:46:50  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 13:46:50  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 13:46:50  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 13:46:50  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 13:46:51  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:47:02  traverseToDeleteParticipantPage :152 - Deleting participant information : 
+INFO  2021-Dec-30 13:47:08  verifySuccessPopUpMessage :109 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 13:51:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:52:07  verifySuccessPopUpMessage :109 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 13:52:08  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:52:47  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 13:52:47  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 13:52:47  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 13:52:47  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 13:52:47  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 13:52:47  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 13:52:47  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 13:52:47  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:53:28  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 13:53:34  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 13:53:34  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 13:53:34  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 13:53:34  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 13:53:34  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 13:53:35  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 13:54:09  traverseToDeleteParticipantPage :152 - Deleting participant information : 
+INFO  2021-Dec-30 13:54:15  verifySuccessPopUpMessage :109 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 14:00:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 14:01:14  verifySuccessPopUpMessage :109 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 14:01:15  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 14:01:38  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 14:01:38  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 14:01:38  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 14:01:38  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 14:01:38  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 14:01:38  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 14:01:38  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 14:01:39  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 14:01:53  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 14:01:59  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 14:01:59  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 14:01:59  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 14:01:59  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 14:01:59  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 14:02:00  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 14:02:18  traverseToDeleteParticipantPage :152 - Deleting participant information : 
+INFO  2021-Dec-30 14:02:24  verifySuccessPopUpMessage :109 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 15:02:51  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:04:10  verifySuccessPopUpMessage :109 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 15:04:11  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:05:21  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 15:05:21  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 15:05:21  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:05:21  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:05:21  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:05:21  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:05:21  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 15:05:22  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:06:31  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 15:06:39  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:06:39  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:06:39  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:06:39  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:06:39  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 15:06:40  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:07:46  traverseToDeleteParticipantPage :152 - Deleting participant information : 
+INFO  2021-Dec-30 15:07:53  verifySuccessPopUpMessage :109 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 15:16:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:16:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:16:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:16:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:17:25  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:17:26  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:17:26  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:17:26  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:23:44  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:24:59  verifySuccessPopUpMessage :109 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 15:24:59  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:26:22  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 15:26:22  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 15:26:22  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:26:22  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:26:22  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:26:22  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:26:22  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 15:26:23  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:27:41  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 15:27:49  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:27:49  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:27:49  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:27:49  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:27:49  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 15:27:50  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:28:59  traverseToDeleteParticipantPage :152 - Deleting participant information : 
+INFO  2021-Dec-30 15:29:06  verifySuccessPopUpMessage :109 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 15:41:55  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:43:14  verifySuccessPopUpMessage :109 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 15:43:15  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:44:31  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 15:44:31  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 15:44:31  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:44:31  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:44:31  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:44:31  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:44:31  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 15:44:32  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:45:44  modifyParticipantData :143 - Modifying participant information : 
+INFO  2021-Dec-30 15:45:51  verifyParticipantDataInAPIAndDataBase :125 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:45:51  verifyParticipantDataInAPIAndDataBase :126 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:45:51  verifyParticipantDataInAPIAndDataBase :127 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:45:51  verifyParticipantDataInAPIAndDataBase :128 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:45:51  verifyParticipantDataInAPIAndDataBase :130 - Validating Participant data : 
+INFO  2021-Dec-30 15:45:52  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:47:02  traverseToDeleteParticipantPage :152 - Deleting participant information : 
+INFO  2021-Dec-30 15:47:09  verifySuccessPopUpMessage :109 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 15:53:56  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:54:55  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 15:54:59  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 15:54:59  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 15:54:59  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:56:03  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 15:56:03  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 15:56:04  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:56:04  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:56:04  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:56:04  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 15:56:04  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 15:56:04  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 15:56:05  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:57:04  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 15:57:10  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 15:57:10  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:57:10  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:57:10  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 15:57:10  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 15:57:10  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 15:57:11  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 15:58:10  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:04:41  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:05:46  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 16:05:50  verifySuccessPopUpMessage :111 - Success Message : Participant is already present
+Close
+INFO  2021-Dec-30 16:05:50  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:05:51  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:06:53  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 16:06:53  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 16:06:53  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 16:06:53  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:06:53  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:06:53  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:06:53  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 16:06:53  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:06:54  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:07:58  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 16:08:05  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 16:08:05  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:08:05  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:08:05  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:08:05  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 16:08:05  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:08:05  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:09:01  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-30 16:09:07  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 16:09:07  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:36:17  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:37:15  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 16:37:21  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 16:37:21  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:37:21  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:38:24  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 16:38:24  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 16:38:25  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 16:38:25  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 16:38:25  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 16:38:25  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 16:38:25  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 16:38:25  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:38:26  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:39:27  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 16:39:35  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 16:39:35  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:39:35  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:39:35  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 16:39:35  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 16:39:35  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 16:39:36  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 16:40:29  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-30 16:40:35  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 16:40:35  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:13:19  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:14:42  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 22:14:46  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 22:14:46  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:14:47  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:16:12  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 22:16:12  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 22:16:12  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 22:16:12  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:16:12  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:16:12  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:16:12  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 22:16:12  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:16:13  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:17:13  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 22:17:20  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 22:17:20  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:17:20  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:17:20  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:17:20  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 22:17:20  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:17:21  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:18:25  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-30 22:18:32  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 22:18:32  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:22:25  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:23:48  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 22:23:53  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 22:23:53  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:23:53  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:25:01  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 22:25:01  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 22:25:02  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 22:25:02  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:25:02  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:25:02  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:25:02  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 22:25:02  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:25:02  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:26:08  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 22:26:22  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 22:26:22  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:26:22  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:26:22  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:26:22  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 22:26:22  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:26:23  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:27:40  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:33:27  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:34:33  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 22:34:37  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 22:34:37  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:34:38  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:35:52  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 22:35:52  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 22:35:52  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 22:35:52  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:35:52  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:35:52  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 22:35:52  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 22:35:52  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:35:53  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:36:43  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 22:36:55  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 22:36:55  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:36:55  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:36:55  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 22:36:55  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 22:36:55  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 22:36:56  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 22:38:15  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-30 22:38:22  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 22:38:22  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:06:32  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:07:17  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 23:07:21  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 23:07:21  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:07:22  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:08:15  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 23:08:15  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 23:08:15  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 23:08:15  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:08:15  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:08:15  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:08:15  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 23:08:15  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:08:15  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:08:58  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 23:09:05  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 23:09:05  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:09:05  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:09:05  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:09:05  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 23:09:05  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:09:05  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:09:53  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-30 23:09:59  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 23:09:59  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:13:31  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:14:44  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 23:14:49  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 23:14:49  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:14:50  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:16:00  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 23:16:00  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 23:16:00  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 23:16:00  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:16:00  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:16:00  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:16:00  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 23:16:00  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:16:01  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:16:56  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 23:17:03  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 23:17:03  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:17:03  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:17:03  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:17:03  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 23:17:03  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:17:03  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:18:09  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-30 23:18:16  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 23:18:16  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:20:36  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:21:45  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-30 23:21:49  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-30 23:21:49  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:21:50  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:22:40  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-30 23:22:40  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-30 23:22:41  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 23:22:41  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:22:41  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:22:41  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-30 23:22:41  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 23:22:41  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:22:41  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:24:00  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-30 23:24:07  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-30 23:24:07  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:24:07  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:24:07  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-30 23:24:07  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-30 23:24:07  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-30 23:24:07  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-30 23:25:12  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-30 23:25:21  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-30 23:25:21  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:23:16  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:24:06  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-31 09:24:10  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-31 09:24:10  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:24:10  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:24:44  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-31 09:24:44  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-31 09:24:44  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 09:24:44  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 09:24:44  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 09:24:44  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 09:24:44  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-31 09:24:44  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:24:45  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:25:19  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-31 09:25:26  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 09:25:26  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 09:25:26  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 09:25:26  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 09:25:26  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-31 09:25:26  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:25:26  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:26:01  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-31 09:26:06  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-31 09:26:06  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:37:50  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:38:31  addCompleteDetailsAndClickOnSaveButton :104 - Adding Participant data : 
+INFO  2021-Dec-31 09:38:35  verifySuccessPopUpMessage :111 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-31 09:38:35  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:38:35  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:39:08  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-31 09:39:08  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-31 09:39:09  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 09:39:09  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 09:39:09  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 09:39:09  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 09:39:09  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-31 09:39:09  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:39:10  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:39:46  modifyParticipantData :145 - Modifying participant information : 
+INFO  2021-Dec-31 09:39:52  verifyParticipantDataInAPIAndDataBase :127 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 09:39:52  verifyParticipantDataInAPIAndDataBase :128 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 09:39:52  verifyParticipantDataInAPIAndDataBase :129 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 09:39:52  verifyParticipantDataInAPIAndDataBase :130 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 09:39:52  verifyParticipantDataInAPIAndDataBase :132 - Validating Participant data : 
+INFO  2021-Dec-31 09:39:52  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 09:39:53  setUp :41 - Launching chrome browser : 
+INFO  2021-Dec-31 09:40:21  traverseToDeleteParticipantPage :154 - Deleting participant information : 
+INFO  2021-Dec-31 09:40:27  verifySuccessPopUpMessage :111 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-31 09:40:27  browserClosure :61 - Closing Browser : 
+INFO  2021-Dec-31 10:30:30  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:31:07  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:31:36  addCompleteDetailsAndClickOnSaveButton :106 - Adding Participant data : 
+INFO  2021-Dec-31 10:31:41  verifySuccessPopUpMessage :114 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-31 10:31:41  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:31:41  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:32:12  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-31 10:32:12  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-31 10:32:12  verifyParticipantDataInAPIAndDataBase :131 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 10:32:12  verifyParticipantDataInAPIAndDataBase :132 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:32:12  verifyParticipantDataInAPIAndDataBase :133 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:32:12  verifyParticipantDataInAPIAndDataBase :134 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:32:12  verifyParticipantDataInAPIAndDataBase :136 - Validating Participant data : 
+INFO  2021-Dec-31 10:32:12  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:32:13  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:32:49  modifyParticipantData :149 - Modifying participant information : 
+INFO  2021-Dec-31 10:32:56  verifyParticipantDataInAPIAndDataBase :131 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 10:32:56  verifyParticipantDataInAPIAndDataBase :132 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 10:32:56  verifyParticipantDataInAPIAndDataBase :133 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 10:32:56  verifyParticipantDataInAPIAndDataBase :134 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 10:32:56  verifyParticipantDataInAPIAndDataBase :136 - Validating Participant data : 
+INFO  2021-Dec-31 10:32:56  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:32:56  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:33:25  traverseToDeleteParticipantPage :159 - Deleting participant information : 
+INFO  2021-Dec-31 10:33:31  verifySuccessPopUpMessage :114 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-31 10:33:33  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:48:02  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:48:32  addCompleteDetailsAndClickOnSaveButton :106 - Adding Participant data : 
+INFO  2021-Dec-31 10:48:36  verifySuccessPopUpMessage :114 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-31 10:48:36  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:48:37  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:49:06  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-31 10:49:06  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-31 10:49:06  verifyParticipantDataInAPIAndDataBase :131 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 10:49:06  verifyParticipantDataInAPIAndDataBase :132 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:49:06  verifyParticipantDataInAPIAndDataBase :133 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:49:06  verifyParticipantDataInAPIAndDataBase :134 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:49:06  verifyParticipantDataInAPIAndDataBase :136 - Validating Participant data : 
+INFO  2021-Dec-31 10:49:06  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:49:07  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:49:35  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:49:35  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:49:56  traverseToDeleteParticipantPage :160 - Deleting participant information : 
+INFO  2021-Dec-31 10:50:03  verifySuccessPopUpMessage :114 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-31 10:50:04  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:55:32  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:56:02  addCompleteDetailsAndClickOnSaveButton :106 - Adding Participant data : 
+INFO  2021-Dec-31 10:56:07  verifySuccessPopUpMessage :114 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-31 10:56:07  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:56:07  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:56:38  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-31 10:56:38  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-31 10:56:38  verifyParticipantDataInAPIAndDataBase :131 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 10:56:38  verifyParticipantDataInAPIAndDataBase :132 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:56:38  verifyParticipantDataInAPIAndDataBase :133 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:56:38  verifyParticipantDataInAPIAndDataBase :134 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 10:56:38  verifyParticipantDataInAPIAndDataBase :136 - Validating Participant data : 
+INFO  2021-Dec-31 10:56:38  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:56:39  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:57:09  modifyParticipantData :149 - Modifying participant information : 
+INFO  2021-Dec-31 10:57:16  verifyParticipantDataInAPIAndDataBase :131 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 10:57:16  verifyParticipantDataInAPIAndDataBase :132 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 10:57:16  verifyParticipantDataInAPIAndDataBase :133 - UI : [Atique Rahman, atique87@gmail.com, 8787878778, ACTIVE, YES, GITAM UNIVERSITY]
+INFO  2021-Dec-31 10:57:16  verifyParticipantDataInAPIAndDataBase :134 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 10:57:16  verifyParticipantDataInAPIAndDataBase :136 - Validating Participant data : 
+INFO  2021-Dec-31 10:57:16  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 10:57:17  setUp :43 - Launching chrome browser : 
+INFO  2021-Dec-31 10:57:48  traverseToDeleteParticipantPage :160 - Deleting participant information : 
+INFO  2021-Dec-31 10:57:54  verifySuccessPopUpMessage :114 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-31 10:57:56  browserClosure :63 - Closing Browser : 
+INFO  2021-Dec-31 11:04:04  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:05:52  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:06:17  addCompleteDetailsAndClickOnSaveButton :108 - Adding Participant data : 
+INFO  2021-Dec-31 11:06:22  verifySuccessPopUpMessage :116 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-31 11:06:22  browserClosure :65 - Closing Browser : 
+INFO  2021-Dec-31 11:06:23  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:06:44  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-31 11:06:44  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-31 11:06:44  verifyParticipantDataInAPIAndDataBase :133 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 11:06:44  verifyParticipantDataInAPIAndDataBase :134 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 11:06:44  verifyParticipantDataInAPIAndDataBase :135 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 11:06:44  verifyParticipantDataInAPIAndDataBase :136 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 11:06:44  verifyParticipantDataInAPIAndDataBase :138 - Validating Participant data : 
+INFO  2021-Dec-31 11:06:44  browserClosure :65 - Closing Browser : 
+INFO  2021-Dec-31 11:06:44  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:07:04  modifyParticipantData :151 - Modifying participant information : 
+INFO  2021-Dec-31 11:07:10  verifyParticipantDataInAPIAndDataBase :133 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 11:07:10  verifyParticipantDataInAPIAndDataBase :134 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 11:07:10  verifyParticipantDataInAPIAndDataBase :135 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 11:07:10  verifyParticipantDataInAPIAndDataBase :136 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 11:07:10  verifyParticipantDataInAPIAndDataBase :138 - Validating Participant data : 
+INFO  2021-Dec-31 11:07:10  browserClosure :65 - Closing Browser : 
+INFO  2021-Dec-31 11:07:11  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:07:35  traverseToDeleteParticipantPage :162 - Deleting participant information : 
+INFO  2021-Dec-31 11:07:41  verifySuccessPopUpMessage :116 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-31 11:07:43  browserClosure :65 - Closing Browser : 
+INFO  2021-Dec-31 11:09:27  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:09:50  addCompleteDetailsAndClickOnSaveButton :108 - Adding Participant data : 
+INFO  2021-Dec-31 11:09:54  verifySuccessPopUpMessage :116 - Success Message : Participant created successfully.
+Close
+INFO  2021-Dec-31 11:09:54  browserClosure :65 - Closing Browser : 
+INFO  2021-Dec-31 11:09:54  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:10:19  getDBConnection :26 - Verifying the JDBC connection
+INFO  2021-Dec-31 11:10:19  getDBConnection :27 - Successfully connected to Database
+INFO  2021-Dec-31 11:10:19  verifyParticipantDataInAPIAndDataBase :133 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 11:10:19  verifyParticipantDataInAPIAndDataBase :134 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 11:10:19  verifyParticipantDataInAPIAndDataBase :135 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 11:10:19  verifyParticipantDataInAPIAndDataBase :136 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2021-Dec-31 11:10:19  verifyParticipantDataInAPIAndDataBase :138 - Validating Participant data : 
+INFO  2021-Dec-31 11:10:19  browserClosure :65 - Closing Browser : 
+INFO  2021-Dec-31 11:10:20  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:10:50  modifyParticipantData :151 - Modifying participant information : 
+INFO  2021-Dec-31 11:10:56  verifyParticipantDataInAPIAndDataBase :133 - Reading Participant data from UI,API and DataBase :
+INFO  2021-Dec-31 11:10:56  verifyParticipantDataInAPIAndDataBase :134 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 11:10:56  verifyParticipantDataInAPIAndDataBase :135 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 11:10:56  verifyParticipantDataInAPIAndDataBase :136 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2021-Dec-31 11:10:56  verifyParticipantDataInAPIAndDataBase :138 - Validating Participant data : 
+INFO  2021-Dec-31 11:10:56  browserClosure :65 - Closing Browser : 
+INFO  2021-Dec-31 11:10:57  setUp :45 - Launching chrome browser : 
+INFO  2021-Dec-31 11:11:22  traverseToDeleteParticipantPage :162 - Deleting participant information : 
+INFO  2021-Dec-31 11:11:28  verifySuccessPopUpMessage :116 - Success Message : Participant deleted successfully.
+Close
+INFO  2021-Dec-31 11:11:30  browserClosure :65 - Closing Browser : 
+INFO  2022-Jan-03 11:09:33  setUp :45 - Launching chrome browser : 
+INFO  2022-Jan-03 11:09:54  addCompleteDetailsAndClickOnSaveButton :108 - Adding Participant data : 
+INFO  2022-Jan-03 11:09:58  verifySuccessPopUpMessage :116 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-03 11:09:58  browserClosure :65 - Closing Browser : 
+INFO  2022-Jan-03 11:09:59  setUp :45 - Launching chrome browser : 
+INFO  2022-Jan-03 11:10:18  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-03 11:10:18  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-03 11:10:18  verifyParticipantDataInAPIAndDataBase :133 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-03 11:10:18  verifyParticipantDataInAPIAndDataBase :134 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-03 11:10:18  verifyParticipantDataInAPIAndDataBase :135 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-03 11:10:18  verifyParticipantDataInAPIAndDataBase :136 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-03 11:10:18  verifyParticipantDataInAPIAndDataBase :138 - Validating Participant data : 
+INFO  2022-Jan-03 11:10:18  browserClosure :65 - Closing Browser : 
+INFO  2022-Jan-03 11:10:19  setUp :45 - Launching chrome browser : 
+INFO  2022-Jan-03 11:10:32  modifyParticipantData :151 - Modifying participant information : 
+INFO  2022-Jan-03 11:10:39  verifyParticipantDataInAPIAndDataBase :133 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-03 11:10:39  verifyParticipantDataInAPIAndDataBase :134 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-03 11:10:39  verifyParticipantDataInAPIAndDataBase :135 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-03 11:10:39  verifyParticipantDataInAPIAndDataBase :136 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-03 11:10:39  verifyParticipantDataInAPIAndDataBase :138 - Validating Participant data : 
+INFO  2022-Jan-03 11:10:39  browserClosure :65 - Closing Browser : 
+INFO  2022-Jan-03 11:10:39  setUp :45 - Launching chrome browser : 
+INFO  2022-Jan-03 11:11:00  traverseToDeleteParticipantPage :162 - Deleting participant information : 
+INFO  2022-Jan-03 11:11:06  verifySuccessPopUpMessage :116 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-03 11:11:07  browserClosure :65 - Closing Browser : 
+INFO  2022-Jan-07 10:07:45  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 10:08:01  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 10:12:04  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 10:12:20  addParticipantInformation :114 - Adding Participant data : 
+INFO  2022-Jan-07 10:12:27  verifySuccessPopUpMessage :128 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-07 10:12:27  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 10:14:20  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 10:14:34  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 10:41:47  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 10:42:07  addParticipantInformation :116 - Adding Participant data : 
+INFO  2022-Jan-07 10:42:07  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 10:52:00  setUp :50 - Launching chrome browser : 
+INFO  2022-Jan-07 10:52:17  addParticipantInformation :117 - Adding Participant data : 
+INFO  2022-Jan-07 10:52:17  browserClosure :70 - Closing Browser : 
+INFO  2022-Jan-07 11:23:12  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:23:31  addParticipantInformation :116 - Adding Participant data : 
+INFO  2022-Jan-07 11:23:31  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 11:24:59  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:25:16  addParticipantInformation :116 - Adding Participant data : 
+INFO  2022-Jan-07 11:25:19  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 11:26:50  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:27:05  addParticipantInformation :116 - Adding Participant data : 
+INFO  2022-Jan-07 11:27:12  verifySuccessPopUpMessage :141 - Success Message : Participant is already present
+Close
+INFO  2022-Jan-07 11:27:12  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 11:55:40  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:56:39  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:57:00  addParticipantInformation :108 - Adding Participant data : 
+INFO  2022-Jan-07 11:57:07  verifySuccessPopUpMessage :122 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-07 11:57:07  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 11:57:08  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:57:29  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-07 11:57:29  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-07 11:57:30  verifyParticipantDataInAPIAndDataBase :139 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-07 11:57:30  verifyParticipantDataInAPIAndDataBase :140 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-07 11:57:30  verifyParticipantDataInAPIAndDataBase :141 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-07 11:57:30  verifyParticipantDataInAPIAndDataBase :142 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-07 11:57:30  verifyParticipantDataInAPIAndDataBase :144 - Validating Participant data : 
+INFO  2022-Jan-07 11:57:30  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 11:57:30  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:57:48  modifyParticipantData :157 - Modifying participant information : 
+INFO  2022-Jan-07 11:57:56  verifyParticipantDataInAPIAndDataBase :139 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-07 11:57:56  verifyParticipantDataInAPIAndDataBase :140 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 11:57:56  verifyParticipantDataInAPIAndDataBase :141 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 11:57:56  verifyParticipantDataInAPIAndDataBase :142 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 11:57:56  verifyParticipantDataInAPIAndDataBase :144 - Validating Participant data : 
+INFO  2022-Jan-07 11:57:56  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 11:57:56  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-07 11:58:10  traverseToDeleteParticipantPage :168 - Deleting participant information : 
+INFO  2022-Jan-07 11:58:16  verifySuccessPopUpMessage :122 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-07 11:58:18  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-07 12:16:58  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:17:19  addParticipantInformation :111 - Adding Participant data : 
+INFO  2022-Jan-07 12:17:26  verifySuccessPopUpMessage :127 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-07 12:17:26  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:17:27  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:17:40  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:17:41  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:17:56  modifyParticipantData :162 - Modifying participant information : 
+INFO  2022-Jan-07 12:18:01  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:18:02  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:18:14  traverseToDeleteParticipantPage :173 - Deleting participant information : 
+INFO  2022-Jan-07 12:18:18  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:19:34  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:19:52  addParticipantInformation :109 - Adding Participant data : 
+INFO  2022-Jan-07 12:19:59  verifySuccessPopUpMessage :125 - Success Message : Participant is already present
+Close
+INFO  2022-Jan-07 12:19:59  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:20:00  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:20:22  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-07 12:20:22  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-07 12:20:22  verifyParticipantDataInAPIAndDataBase :143 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-07 12:20:22  verifyParticipantDataInAPIAndDataBase :144 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:20:22  verifyParticipantDataInAPIAndDataBase :145 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:20:22  verifyParticipantDataInAPIAndDataBase :146 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:20:22  verifyParticipantDataInAPIAndDataBase :148 - Validating Participant data : 
+INFO  2022-Jan-07 12:20:22  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:20:23  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:20:40  modifyParticipantData :161 - Modifying participant information : 
+INFO  2022-Jan-07 12:20:45  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:20:46  setUp :48 - Launching chrome browser : 
+INFO  2022-Jan-07 12:21:03  traverseToDeleteParticipantPage :172 - Deleting participant information : 
+INFO  2022-Jan-07 12:21:08  browserClosure :66 - Closing Browser : 
+INFO  2022-Jan-07 12:22:23  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:22:37  addParticipantInformation :106 - Adding Participant data : 
+INFO  2022-Jan-07 12:22:45  verifySuccessPopUpMessage :123 - Success Message : Participant is already present
+Close
+INFO  2022-Jan-07 12:22:45  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 12:22:45  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:23:06  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-07 12:23:06  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-07 12:23:06  verifyParticipantDataInAPIAndDataBase :140 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-07 12:23:06  verifyParticipantDataInAPIAndDataBase :141 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:23:06  verifyParticipantDataInAPIAndDataBase :142 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:23:06  verifyParticipantDataInAPIAndDataBase :143 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:23:06  verifyParticipantDataInAPIAndDataBase :145 - Validating Participant data : 
+INFO  2022-Jan-07 12:23:07  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 12:23:07  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:23:24  modifyParticipantData :158 - Modifying participant information : 
+INFO  2022-Jan-07 12:23:31  verifyParticipantDataInAPIAndDataBase :140 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-07 12:23:31  verifyParticipantDataInAPIAndDataBase :141 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:23:31  verifyParticipantDataInAPIAndDataBase :142 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:23:31  verifyParticipantDataInAPIAndDataBase :143 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:23:31  verifyParticipantDataInAPIAndDataBase :145 - Validating Participant data : 
+INFO  2022-Jan-07 12:23:31  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 12:23:32  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:23:44  traverseToDeleteParticipantPage :169 - Deleting participant information : 
+INFO  2022-Jan-07 12:23:51  verifySuccessPopUpMessage :123 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-07 12:23:53  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 12:25:33  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:25:49  addParticipantInformation :106 - Adding Participant data : 
+INFO  2022-Jan-07 12:25:56  verifySuccessPopUpMessage :123 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-07 12:25:56  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 12:25:57  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:26:18  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-07 12:26:18  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-07 12:26:18  verifyParticipantDataInAPIAndDataBase :140 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-07 12:26:18  verifyParticipantDataInAPIAndDataBase :141 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-07 12:26:18  verifyParticipantDataInAPIAndDataBase :142 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-07 12:26:18  verifyParticipantDataInAPIAndDataBase :143 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-07 12:26:18  verifyParticipantDataInAPIAndDataBase :145 - Validating Participant data : 
+INFO  2022-Jan-07 12:26:18  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 12:26:19  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:26:34  modifyParticipantData :158 - Modifying participant information : 
+INFO  2022-Jan-07 12:26:41  verifyParticipantDataInAPIAndDataBase :140 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-07 12:26:41  verifyParticipantDataInAPIAndDataBase :141 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:26:41  verifyParticipantDataInAPIAndDataBase :142 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:26:41  verifyParticipantDataInAPIAndDataBase :143 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-07 12:26:41  verifyParticipantDataInAPIAndDataBase :145 - Validating Participant data : 
+INFO  2022-Jan-07 12:26:41  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-07 12:26:42  setUp :47 - Launching chrome browser : 
+INFO  2022-Jan-07 12:27:03  traverseToDeleteParticipantPage :169 - Deleting participant information : 
+INFO  2022-Jan-07 12:27:10  verifySuccessPopUpMessage :123 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-07 12:27:12  browserClosure :67 - Closing Browser : 
+INFO  2022-Jan-09 16:07:15  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:08:54  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:08:55  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:11:17  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:12:25  addParticipantInformation :108 - Adding Participant data : 
+INFO  2022-Jan-09 16:12:33  verifySuccessPopUpMessage :125 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-09 16:12:33  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:12:34  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:13:55  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-09 16:13:55  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-09 16:13:55  verifyParticipantDataInAPIAndDataBase :142 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-09 16:13:55  verifyParticipantDataInAPIAndDataBase :143 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-09 16:13:55  verifyParticipantDataInAPIAndDataBase :144 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-09 16:13:55  verifyParticipantDataInAPIAndDataBase :145 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-09 16:13:55  verifyParticipantDataInAPIAndDataBase :147 - Validating Participant data : 
+INFO  2022-Jan-09 16:13:55  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:13:56  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:15:07  modifyParticipantData :160 - Modifying participant information : 
+INFO  2022-Jan-09 16:15:16  verifyParticipantDataInAPIAndDataBase :142 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-09 16:15:16  verifyParticipantDataInAPIAndDataBase :143 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-09 16:15:16  verifyParticipantDataInAPIAndDataBase :144 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-09 16:15:16  verifyParticipantDataInAPIAndDataBase :145 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-09 16:15:16  verifyParticipantDataInAPIAndDataBase :147 - Validating Participant data : 
+INFO  2022-Jan-09 16:15:16  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:15:17  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:16:33  traverseToDeleteParticipantPage :171 - Deleting participant information : 
+INFO  2022-Jan-09 16:16:41  verifySuccessPopUpMessage :125 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-09 16:16:43  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:17:47  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:19:01  addParticipantInformation :108 - Adding Participant data : 
+INFO  2022-Jan-09 16:19:08  verifySuccessPopUpMessage :125 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-09 16:19:08  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:19:09  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:20:26  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-09 16:20:26  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-09 16:20:26  verifyParticipantDataInAPIAndDataBase :142 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-09 16:20:26  verifyParticipantDataInAPIAndDataBase :143 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-09 16:20:26  verifyParticipantDataInAPIAndDataBase :144 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-09 16:20:26  verifyParticipantDataInAPIAndDataBase :145 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-09 16:20:26  verifyParticipantDataInAPIAndDataBase :147 - Validating Participant data : 
+INFO  2022-Jan-09 16:20:26  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:20:26  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:21:33  modifyParticipantData :160 - Modifying participant information : 
+INFO  2022-Jan-09 16:21:42  verifyParticipantDataInAPIAndDataBase :142 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-09 16:21:42  verifyParticipantDataInAPIAndDataBase :143 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-09 16:21:42  verifyParticipantDataInAPIAndDataBase :144 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-09 16:21:42  verifyParticipantDataInAPIAndDataBase :145 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-09 16:21:42  verifyParticipantDataInAPIAndDataBase :147 - Validating Participant data : 
+INFO  2022-Jan-09 16:21:42  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-09 16:21:43  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-09 16:22:42  traverseToDeleteParticipantPage :171 - Deleting participant information : 
+INFO  2022-Jan-09 16:22:52  verifySuccessPopUpMessage :125 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-09 16:22:54  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 08:54:27  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 08:54:54  addParticipantInformation :108 - Adding Participant data : 
+INFO  2022-Jan-10 08:55:00  verifySuccessPopUpMessage :125 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-10 08:55:00  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 08:55:01  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 08:55:36  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 08:55:37  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 08:55:57  modifyParticipantData :160 - Modifying participant information : 
+INFO  2022-Jan-10 08:56:03  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 08:56:04  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 08:56:24  traverseToDeleteParticipantPage :171 - Deleting participant information : 
+INFO  2022-Jan-10 08:56:30  verifySuccessPopUpMessage :125 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-10 08:56:31  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 09:36:17  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 09:36:53  addParticipantInformation :108 - Adding Participant data : 
+INFO  2022-Jan-10 09:36:59  verifySuccessPopUpMessage :125 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-10 09:36:59  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 09:39:19  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 09:40:20  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-10 09:40:20  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-10 09:40:20  verifyParticipantDataInAPIAndDataBase :142 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-10 09:40:20  verifyParticipantDataInAPIAndDataBase :143 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-10 09:40:20  verifyParticipantDataInAPIAndDataBase :144 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-10 09:40:20  verifyParticipantDataInAPIAndDataBase :145 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-10 09:40:20  verifyParticipantDataInAPIAndDataBase :147 - Validating Participant data : 
+INFO  2022-Jan-10 09:40:20  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 10:26:02  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 10:26:47  traverseToDeleteParticipantPage :171 - Deleting participant information : 
+INFO  2022-Jan-10 10:27:05  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 10:27:38  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 10:28:04  traverseToDeleteParticipantPage :171 - Deleting participant information : 
+INFO  2022-Jan-10 10:28:22  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 10:29:45  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 10:30:11  addParticipantInformation :108 - Adding Participant data : 
+INFO  2022-Jan-10 10:30:17  verifySuccessPopUpMessage :125 - Success Message : Participant created successfully.
+Close
+INFO  2022-Jan-10 10:30:17  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 10:30:18  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 10:30:53  getDBConnection :26 - Verifying the JDBC connection
+INFO  2022-Jan-10 10:30:53  getDBConnection :27 - Successfully connected to Database
+INFO  2022-Jan-10 10:30:53  verifyParticipantDataInAPIAndDataBase :142 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-10 10:30:53  verifyParticipantDataInAPIAndDataBase :143 - API : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-10 10:30:53  verifyParticipantDataInAPIAndDataBase :144 - UI : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-10 10:30:53  verifyParticipantDataInAPIAndDataBase :145 - JDBC : [Mahadev, Mahadev123@gmail.com, 7676335566, ACTIVE, YES, Test Univeristy1]
+INFO  2022-Jan-10 10:30:53  verifyParticipantDataInAPIAndDataBase :147 - Validating Participant data : 
+INFO  2022-Jan-10 10:30:53  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 10:30:53  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 10:31:15  modifyParticipantData :160 - Modifying participant information : 
+INFO  2022-Jan-10 10:31:22  verifyParticipantDataInAPIAndDataBase :142 - Reading Participant data from UI,API and DataBase :
+INFO  2022-Jan-10 10:31:22  verifyParticipantDataInAPIAndDataBase :143 - API : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-10 10:31:22  verifyParticipantDataInAPIAndDataBase :144 - UI : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-10 10:31:22  verifyParticipantDataInAPIAndDataBase :145 - JDBC : [Mahadeva R, Mahadev123@gmail.com, 9988776655, ACTIVE, NO, Test Univeristy1]
+INFO  2022-Jan-10 10:31:22  verifyParticipantDataInAPIAndDataBase :147 - Validating Participant data : 
+INFO  2022-Jan-10 10:31:22  browserClosure :69 - Closing Browser : 
+INFO  2022-Jan-10 10:31:22  setUp :49 - Launching chrome browser : 
+INFO  2022-Jan-10 10:31:39  traverseToDeleteParticipantPage :171 - Deleting participant information : 
+INFO  2022-Jan-10 10:31:45  verifySuccessPopUpMessage :125 - Success Message : Participant deleted successfully.
+Close
+INFO  2022-Jan-10 10:31:47  browserClosure :69 - Closing Browser : 
+INFO  2023-Sep-07 17:35:50  setUp :53 - Launching chrome browser : 
+INFO  2023-Sep-07 17:36:13  browserClosure :73 - Closing Browser : 
+INFO  2023-Sep-07 17:36:13  browserClosure :73 - Closing Browser : 
+INFO  2023-Sep-07 17:36:14  browserClosure :73 - Closing Browser : 
+INFO  2023-Sep-07 17:36:14  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:15:37  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:16:00  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:16:00  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:16:00  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:16:00  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:17:20  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:17:23  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:17:40  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:17:40  browserClosure :95 - Closing Browser : 
+INFO  2026-Apr-19 16:24:07  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:24:12  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:24:12  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:24:15  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:24:15  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:24:18  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:24:19  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:24:22  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:26:28  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:26:39  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:26:39  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:26:50  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:26:50  setUp :53 - Launching chrome browser : 
+INFO  2026-Apr-19 16:26:54  browserClosure :73 - Closing Browser : 
+INFO  2026-Apr-19 16:26:56  setUp :53 - Launching chrome browser : 
