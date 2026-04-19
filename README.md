@@ -32,20 +32,6 @@ The framework follows best practices:
 * TestNG runner for execution
 * Data-driven testing using DataTables
 
-### 📁 Project Structure
-
-```
-src/
- ├── test/java
- │   ├── stepdefinitions
- │   ├── pageObjects
- │   ├── testrunner
- │   └── utilities
- ├── test/resources
- │   └── Features
- └── testReport
-```
-
 ---
 
 ## 🧪 Test Scenarios Covered
